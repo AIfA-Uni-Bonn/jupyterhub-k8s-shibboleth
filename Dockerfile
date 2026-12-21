@@ -1,4 +1,6 @@
-FROM jupyterhub/k8s-hub:1.1.3
+#FROM jupyterhub/k8s-hub:1.1.3
+#FROM jupyterhub/k8s-hub:1.1.3-n033.h8cd5a187
+FROM jupyterhub/k8s-hub:3.0.0
 
 # used from main hub Dockerfile
 ARG NB_USER=jovyan
